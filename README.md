@@ -21,7 +21,7 @@
 Hello! I'm **Lincon Rahman**, a Computer Science & Engineering student from Bangladesh.
 
 - 🎓 CSE Student at Gono Bishwabidyalay
-- 💻 Interested in Software Development
+- 💻 Interested in Ai, ML, & Data Scicnce.
 - 🌱 Currently learning C Programming
 - 🚀 Exploring Programming and Technology
 - 🎯 Goal: Become a Skilled Software Developer
