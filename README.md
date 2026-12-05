@@ -6,7 +6,7 @@
 
 # Hi, I'm Lincon Rahman 👋
 
-### Aspiring Software Developer
+### Ai, ML, & Data Scicnce. 
 
 *Learning • Building • Improving*
 
